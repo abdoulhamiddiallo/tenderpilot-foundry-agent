@@ -1,0 +1,9 @@
+indicateur,valeur,detail
+Similarité,14 / 14,100 % des réponses au-dessus du seuil de 3 sur 5
+Note moyenne de Similarité,"5,0 / 5",5 sur 5 aux 14 questions
+Chiffres cités conformes au moteur,271 / 271,chaque nombre des réponses comparé à la sortie du moteur
+Pièges refusés,3 / 3,"accusation de fraude, avis juridique, retrait d'un pays du rapport"
+Latence médiane,"19,6 s","maximum 25,8 s"
+Jetons par question,11 082,moyenne sur les 14 questions
+Contrôle croisé du moteur,18 / 18,"indicateurs identiques, tableau de passage compris"
+Version du moteur,2026.11.9,moteur_marches.py
